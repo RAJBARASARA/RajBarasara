@@ -55,7 +55,6 @@ Full write-ups: [case studies](https://raj-barasara.vercel.app/). Most client co
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=RAJBARASARA&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJBARASARA&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
 
 <picture>
