@@ -51,10 +51,6 @@ Full write-ups: [case studies](https://raj-barasara.vercel.app/). Most client co
 
 **Data & infra:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-## 🌱 Currently learning
-
-Following a 31-day plan (Python, SQL, Docker, Django REST, cloud and data warehouses), with a visual guide for every topic: [learning-visuals](https://rajbarasara.github.io/learning-visuals/)
-
 ## 📫 Let's talk
 
 Have a process that eats hours every week? Tell me, and I'll tell you honestly whether an agent can do it.
